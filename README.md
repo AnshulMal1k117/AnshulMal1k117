@@ -1,23 +1,37 @@
-![Anshul Malik · Android, Kotlin, Node.js and Python](./assets/header.svg)
+![Anshul Malik · Android, backend and AI · Kotlin, Node.js, Redis and Python](./assets/dusk.svg)
 
-Hi, I’m **Anshul**. I build Android apps in Kotlin and experiment with backend services and AI.
+## Hey, I’m Anshul 👋
 
-## Selected projects
+I build Android apps in Kotlin. I also experiment with backend services and AI. Here are three projects and a small design decision from each.
+
+<a href="https://github.com/AnshulMal1k117/Harmony"><img align="right" width="80" src="./assets/harmony.svg" alt=""></a>
 
 ### [Harmony](https://github.com/AnshulMal1k117/Harmony) · Android music player
 
-Harmony finds music stored on your phone. It waits for permission before scanning, then uses Android’s MediaStore to list the newest tracks first. Missing details show up as “Unknown” so you can still browse the songs.
+What happens when a song has no title? Harmony keeps it in your library and fills in missing details with “Unknown”. It lists the newest tracks first.
 
-[Explore the library scan](https://github.com/AnshulMal1k117/Harmony/blob/master/app/src/main/java/com/example/harmony/MainActivity.kt#L148-L180) · `Kotlin` `MediaStore` `Glide`
+[Explore the library scan ↗](https://github.com/AnshulMal1k117/Harmony/blob/master/app/src/main/java/com/example/harmony/MainActivity.kt#L148-L180) &nbsp; · &nbsp; <sub>Kotlin · MediaStore · Glide</sub>
 
-### [URL Shortener](https://github.com/AnshulMal1k117/url-shortener) · Backend
+---
 
-How does a redirect find the original URL? The service uses the short code itself to choose one of three Redis clients. Creating a link and looking it up both use the same function.
+<a href="https://github.com/AnshulMal1k117/url-shortener"><img align="right" width="80" src="./assets/links.svg" alt=""></a>
 
-[See the routing logic](https://github.com/AnshulMal1k117/url-shortener/blob/master/index.js#L16-L19) · `Node.js` `Express` `Redis`
+### [URL Shortener](https://github.com/AnshulMal1k117/url-shortener) · Link routing
+
+A short link needs to find its way back to the original URL. I use the short code to pick one of three Redis clients, so saving and opening a link follow the same route.
+
+[See how a code maps to Redis ↗](https://github.com/AnshulMal1k117/url-shortener/blob/master/index.js#L16-L19) &nbsp; · &nbsp; <sub>Node.js · Express · Redis</sub>
+
+---
+
+<a href="https://github.com/AnshulMal1k117/FInalDebate"><img align="right" width="80" src="./assets/debate.svg" alt=""></a>
 
 ### [Debate Master](https://github.com/AnshulMal1k117/FInalDebate) · AI debate practice
 
-Pick a topic, make your case and adjust how hard the AI pushes back. The prompt asks for counterarguments in 40 words or fewer to keep each round quick.
+Pick a topic and dial up the difficulty. To keep the exchange quick, I ask the AI to make its counterargument in 40 words or fewer.
 
-[Read the debate prompt](https://github.com/AnshulMal1k117/FInalDebate/blob/main/clone.py#L19-L43) · `Python` `Streamlit` `OpenAI`
+[Read the debate prompt ↗](https://github.com/AnshulMal1k117/FInalDebate/blob/main/clone.py#L19-L43) &nbsp; · &nbsp; <sub>Python · Streamlit · OpenAI</sub>
+
+---
+
+<p align="center"><a href="https://github.com/AnshulMal1k117?tab=repositories"><strong>Browse all my public repositories →</strong></a></p>
