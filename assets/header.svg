@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="220" viewBox="0 0 960 220" role="img" aria-labelledby="title">
+<title id="title">Anshul Malik · Android, Kotlin, Node.js and Python</title>
+<defs>
+  <linearGradient id="bg" x2="1" y2=".25"><stop stop-color="#10182e"/><stop offset="1" stop-color="#183a48"/></linearGradient>
+  <linearGradient id="wave"><stop stop-color="#74f3cc"/><stop offset="1" stop-color="#98aaff"/></linearGradient>
+  <pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="8" cy="8" r="1" fill="#94d9e8" opacity=".2"/></pattern>
+</defs>
+<rect width="960" height="220" rx="20" fill="url(#bg)"/>
+<rect x="512" width="432" height="220" fill="url(#dots)"/>
+<g font-family="Arial,Helvetica,sans-serif">
+  <text x="42" y="99" fill="#f7faff" font-size="66" font-weight="700" letter-spacing="-2">Anshul Malik</text>
+  <g transform="translate(46 132)">
+    <rect width="104" height="36" rx="10" fill="#21374c" stroke="#456178"/>
+    <circle cx="17" cy="18" r="4" fill="#69efba"/>
+    <text x="29" y="24" font-size="18" fill="#edf6ff">Android</text>
+  </g>
+  <g transform="translate(162 132)">
+    <rect width="88" height="36" rx="10" fill="#21374c" stroke="#456178"/>
+    <circle cx="17" cy="18" r="4" fill="#bea6ff"/>
+    <text x="29" y="24" font-size="18" fill="#edf6ff">Kotlin</text>
+  </g>
+  <g transform="translate(262 132)">
+    <rect width="104" height="36" rx="10" fill="#21374c" stroke="#456178"/>
+    <circle cx="17" cy="18" r="4" fill="#9fe787"/>
+    <text x="29" y="24" font-size="18" fill="#edf6ff">Node.js</text>
+  </g>
+  <g transform="translate(378 132)">
+    <rect width="104" height="36" rx="10" fill="#21374c" stroke="#456178"/>
+    <circle cx="17" cy="18" r="4" fill="#ffd884"/>
+    <text x="29" y="24" font-size="18" fill="#edf6ff">Python</text>
+  </g>
+</g>
+<g fill="url(#wave)">
+  <path d="M535 106h5v8h-5Z M544 105.5h5v9h-5Z M553 105h5v10h-5Z M562 100h5v20h-5Z M571 91.5h5v37h-5Z M580 93h5v34h-5Z M589 92.5h5v35h-5Z M598 72.5h5v75h-5Z M607 66.5h5v87h-5Z M616 86h5v48h-5Z M625 89.5h5v41h-5Z M634 80h5v60h-5Z M643 86h5v48h-5Z M652 97.5h5v25h-5Z M661 93h5v34h-5Z M670 77h5v66h-5Z M679 76h5v68h-5Z M688 86.5h5v47h-5Z M697 67.5h5v85h-5Z M706 37.5h5v145h-5Z M715 54.5h5v111h-5Z M724 76h5v68h-5Z M733 50.5h5v119h-5Z M742 38.5h5v143h-5Z M751 70.5h5v79h-5Z M760 86h5v48h-5Z M769 74h5v72h-5Z M778 78.5h5v63h-5Z M787 95h5v30h-5Z M796 97.5h5v25h-5Z M805 87.5h5v45h-5Z M814 85h5v50h-5Z M823 93.5h5v33h-5Z M832 88h5v44h-5Z M841 72.5h5v75h-5Z M850 80h5v60h-5Z M859 95.5h5v29h-5Z M868 94.5h5v31h-5Z M877 94h5v32h-5Z M886 101.5h5v17h-5Z M895 105.5h5v9h-5Z M904 106h5v8h-5Z M913 106.5h5v7h-5Z"/>
+</g>
+<g transform="translate(726 110)">
+  <circle r="46" fill="#111f36" stroke="#83ebdd" stroke-width="3"/>
+  <path d="M-7-13l-14 13 14 13M7-13L21 0 7 13" fill="none" stroke="#a1ffea" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+</svg>
