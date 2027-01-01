@@ -1,42 +1,50 @@
 ![Anshul Malik · Android, web and backend development · Kotlin, Node.js, .NET and React](./assets/skyline.svg)
 
-Hi, I’m **Anshul**. I build Android apps with Kotlin, web interfaces with React, and backend services with C# and Node.js.
+Hi, I’m **Anshul Malik** 👋 I’m a software engineer working on backend integrations. I like figuring out what happens when a request arrives twice, a service takes too long to respond, or a record is missing a field.
 
-## Selected projects
+Outside work, I build Android apps and web tools. I’m also getting into game development, with a soft spot for old-school top-down 2D games.
 
-<img align="right" width="64" src="./assets/meals.svg" alt="">
+## Why I built a URL shortener twice
 
-### [DietTracker](https://github.com/AnshulMal1k117/DietTracker)
+I wanted to see how changing the database would change the way I wrote the same feature. Here are two decisions you can trace in the code.
 
-Log meals and see how much of your daily calorie goal remains. Pick any date to review that day’s protein, carbs and fat.
+**[Node.js + Redis](https://github.com/AnshulMal1k117/url-shortener) · Where does the link live?**  
+The code itself determines which Redis instance stores the URL. A redirect uses the same calculation to find it again. Links expire after an hour by default. [See how the app picks a shard](https://github.com/AnshulMal1k117/url-shortener/blob/master/index.js#L17-L26)
 
-`C#` `ASP.NET Core MVC` &nbsp; [Daily summary ↗](https://github.com/AnshulMal1k117/DietTracker/blob/master/DietTracker/Controllers/HomeController.cs)
+**[ASP.NET Core + SQL Server](https://github.com/AnshulMal1k117/UrlShortener) · What if the code is taken?**  
+The app checks each eight-character code against existing links using Entity Framework Core. If it finds a match, it tries again, up to 12 attempts. [See the collision check](https://github.com/AnshulMal1k117/UrlShortener/blob/master/UrlShortener/Controllers/HomeController.cs#L107-L130)
 
-<img align="right" width="64" src="./assets/editor.svg" alt="">
-
-### [Code Editor](https://github.com/AnshulMal1k117/code-editor)
-
-Write and run code in six languages from the browser. If a run takes too long, the editor cancels the request and explains the timeout.
-
-`React` `Monaco Editor` &nbsp; [Execution client ↗](https://github.com/AnshulMal1k117/code-editor/blob/main/src/api.js)
+## Apps I’ve built
 
 <img align="right" width="64" src="./assets/harmony.svg" alt="">
 
-### [Harmony](https://github.com/AnshulMal1k117/Harmony)
+### [Harmony](https://github.com/AnshulMal1k117/Harmony) · Android music player
 
-Browse music stored on your Android phone, newest tracks first. Songs stay in the library even when the title, album or artist is missing.
+Search the music on your phone, build playlists and control playback while browsing. Harmony keeps tracks with missing tags in your library and labels the missing details “Unknown.”
 
-`Kotlin` `MediaStore` &nbsp; [Library scan ↗](https://github.com/AnshulMal1k117/Harmony/blob/master/app/src/main/java/com/example/harmony/MainActivity.kt#L148-L180)
+`Kotlin` `MediaStore` · [Scan the music library](https://github.com/AnshulMal1k117/Harmony/blob/master/app/src/main/java/com/example/harmony/MainActivity.kt#L397-L456)
 
-## One problem, two backends
+<img align="right" width="64" src="./assets/editor.svg" alt="">
 
-I built two URL shorteners. Each takes a different approach to storing and retrieving links.
+### [Code Editor](https://github.com/AnshulMal1k117/code-editor) · Six languages in the browser
 
-- **[Node.js and Redis](https://github.com/AnshulMal1k117/url-shortener)** — The short code determines which of three Redis instances stores the destination.
-- **[ASP.NET Core and SQL Server](https://github.com/AnshulMal1k117/UrlShortener)** — Entity Framework Core stores the links, and the web interface lists recent links for quick copying.
+Run JavaScript, TypeScript, Python, Java, C# or PHP. When a run fails, the editor tells you whether the request timed out, hit a rate limit or ran into a problem with the execution service.
 
-## More projects
+`React` `Monaco Editor` · [Handle execution errors](https://github.com/AnshulMal1k117/code-editor/blob/main/src/api.js#L21-L51)
+
+<img align="right" width="64" src="./assets/meals.svg" alt="">
+
+### [DietTracker](https://github.com/AnshulMal1k117/DietTracker) · Meal log
+
+Set a calorie goal and see what’s left as you log each meal. Pick a date to review your protein, carbs and fat for that day.
+
+`C#` `ASP.NET Core MVC` · [Load a daily summary](https://github.com/AnshulMal1k117/DietTracker/blob/master/DietTracker/Controllers/HomeController.cs#L17-L22)
+
+<details>
+<summary>More projects</summary>
 
 [YouTube Data](https://github.com/AnshulMal1k117/YoutubeData) · Android video search  
 [WeatherApp](https://github.com/AnshulMal1k117/WeatherApp) · Windows weather app in C#  
 [Debate Master](https://github.com/AnshulMal1k117/FInalDebate) · AI debate practice with adjustable difficulty
+
+</details>
